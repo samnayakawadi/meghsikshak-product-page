@@ -1,0 +1,443 @@
+{
+  "navbar": {
+    "logoAlt": "MeghSikshak Logo",
+    "whatsappLink": "https://wa.link/kjwgg3",
+    "menuItems": [
+      { "name": "Home", "href": "#home" },
+      { "name": "Target Sectors", "href": "#organizations" },
+      { "name": "Platform Features", "href": "#highlights" },
+      { "name": "Why Choose Us?", "href": "#features" },
+      { "name": "Clients", "href": "#clients" },
+      { "name": "Get in Touch", "href": "#contact" }
+    ]
+  },
+
+  "hero": {
+    "heading": "The Best Enterprise Software for Online Learning",
+    "subtext": [
+      "A one-stop web-based enterprise application to fulfill your online education goals — training, skill upgradation, knowledge evaluation, certification, and examinations.",
+      "Ensures full control over your application and data.",
+      "Designed for government institutions and large corporations."
+    ],
+    "ctaButtons": [
+      {
+        "label": "Get In Touch",
+        "icon": "fas fa-envelope",
+        "href": "mailto:meghsikshak@cdac.in",
+        "style": "primary"
+      },
+      {
+        "label": "Download Brochure (PDF)",
+        "icon": "fas fa-download",
+        "href": "/downloads/meghsikshak-brochure.pdf",
+        "style": "secondary",
+        "target": "_blank"
+      }
+    ]
+  },
+
+  "stats": [
+    {
+      "icon": "fa-solid fa-handshake",
+      "color": "indigo",
+      "value": 19,
+      "suffix": "+",
+      "label": "Clients",
+      "duration": 2
+    },
+    {
+      "icon": "fa-solid fa-book-open",
+      "color": "purple",
+      "value": 236,
+      "suffix": "+",
+      "label": "Courses",
+      "duration": 2
+    },
+    {
+      "icon": "fa-solid fa-users",
+      "color": "pink",
+      "value": 400293,
+      "suffix": "+",
+      "separator": ",",
+      "label": "Users",
+      "duration": 2.5
+    },
+    {
+      "icon": "fa-solid fa-certificate",
+      "color": "indigo",
+      "value": 929124,
+      "suffix": "+",
+      "separator": ",",
+      "label": "Certifications",
+      "duration": 3
+    }
+  ],
+
+  "organizations": {
+    "sectionTitle": "Designed for",
+    "sectionHighlights": ["Government Institutions, Defence Organizations, Corporates", "Educational Institutions"],
+    "sectionSubtext": "Our solutions are developed using superior enterprise technologies to suit a wide range of target users.",
+    "cards": [
+      {
+        "icon": "fa-solid fa-landmark",
+        "title": "Government",
+        "description": "Meghsikshak is a versatile tool that serves multiple needs of delivering online education for skill upgradation, capacity building, training, campaigns, credential programs, knowledge enhancement, etc.",
+        "features": [
+          "Complete application control",
+          "Seamless Content Distribution",
+          "Secure and Scalable",
+          "Multilingual support",
+          "Easy to Manage"
+        ]
+      },
+      {
+        "icon": "fa-solid fa-building",
+        "title": "Corporates",
+        "description": "Meghsikshak comes in handy to Corporates to offer job-based skills, knowledge management, skill evaluation leading to promotion, etc.",
+        "features": [
+          "Cloud-enabled",
+          "Easy Integration and Customization",
+          "Custom branding",
+          "Efficient Collaboration Tools"
+        ]
+      },
+      {
+        "icon": "fa-solid fa-school",
+        "title": "Education",
+        "description": "Meghsikshak empowers educational institutions to offer an effective learning environment that supports online and offline education.",
+        "features": [
+          "Personalized Learning",
+          "Flexible Access to Content",
+          "Scalable Platform for Students",
+          "Rich Educational Tools"
+        ]
+      }
+    ]
+  },
+
+  "productOverview": {
+    "sectionTitle": "Product Overview",
+    "sectionSubtext": "Offers a balanced service offering of user engagement, convenience, scalability, and security",
+    "features": [
+      {
+        "image": "highlights/cloud.png",
+        "title": "Offered on Cloud or On-Premise",
+        "description": "Offers flexible models of platform access — Cloud-based service or a Standalone application hosted at your premise."
+      },
+      {
+        "image": "highlights/edit.png",
+        "title": "Easy Customization",
+        "description": "Easy customization to meet your needs is our forte and Meghsikshak's unique adaptability."
+      },
+      {
+        "image": "highlights/integrate.png",
+        "title": "Seamless Integrations",
+        "description": "Enables seamless integration with existing applications/services to minimize disruption of ongoing services."
+      },
+      {
+        "image": "highlights/secure.png",
+        "title": "Secure and Scalable",
+        "description": "Developed to be secure and scalable in all aspects."
+      },
+      {
+        "image": "highlights/interface.png",
+        "title": "Intuitive User Interface",
+        "description": "A responsive, user-friendly, and intuitive user interface that maximizes platform utility."
+      },
+      {
+        "image": "highlights/compliant.png",
+        "title": "Standards Compliance",
+        "description": "Compliant with major standards such as QTI for assessment and SCORM for content distribution."
+      }
+    ]
+  },
+
+  "advancedFeatures": {
+    "sectionTitle": "Why choose",
+    "sectionBrand": "MeghSikshak?",
+    "sectionSubtext": "A flexible, one-stop solution for all types of online learning",
+    "components": [
+      {
+        "icon": "fa-solid fa-user-lock",
+        "title": "Secure Registration & Login",
+        "description": "Well-designed secure registration and login ensure swift onboarding of users with analytics to learn more about them.",
+        "features": [
+          "Accommodates multiple login methods",
+          "User Document Upload – personalization & authentication",
+          "Secured with Captcha",
+          "Error Validations with adaptive messages"
+        ]
+      },
+      {
+        "icon": "fa-solid fa-globe",
+        "title": "Multilingual Application",
+        "description": "Truly multilingual with support to all constitutionally recognised Indian languages, besides English.",
+        "features": [
+          "Supports Multiple Indian Languages",
+          "Supports adding new Language"
+        ]
+      },
+      {
+        "icon": "fa-solid fa-users",
+        "title": "Multiple Roles",
+        "description": "Our learning platform has primarily three user roles: Learner, Instructor, and Admin.",
+        "features": [
+          "Instructor — Develops, oversees, and submits the content to the admin for approval",
+          "Learner — Consumes the content in a self-paced manner",
+          "Admin — Oversees the overall administration of the platform"
+        ]
+      },
+      {
+        "icon": "fa-solid fa-clipboard-list",
+        "title": "Course Structure",
+        "description": "Well-structured and learner-friendly organization of course content to enable a fruitful learning experience.",
+        "features": [
+          "Parent-Child Hierarchy",
+          "Instructor-friendly Content Organizer",
+          "Supports Multiple Content Types (Images/Videos/Documents)",
+          "Progressive Display of Content Based on User Consumption",
+          "Track Content Completion Progress"
+        ]
+      },
+      {
+        "icon": "fa-solid fa-bullhorn",
+        "title": "Announcements",
+        "description": "Enables seamless communication of key announcements by Instructors to the learners.",
+        "features": [
+          "Chronologically sequenced",
+          "Transmitted instantly",
+          "Multiple variants to suit user needs"
+        ]
+      },
+      {
+        "icon": "fa-solid fa-comments",
+        "title": "Discussion Forum",
+        "description": "Facilitates peer to peer communication and learning.",
+        "features": [
+          "Moderated by Instructors",
+          "Displayed as threaded conversations",
+          "Facility to capture user likes"
+        ]
+      },
+      {
+        "icon": "fa-solid fa-star",
+        "title": "Course Feedback & Review",
+        "description": "Facilitates instructors to seek course feedback and learners to register their feedback.",
+        "features": [
+          "Standardised Feedback Templates",
+          "Moderated View of Learner Feedback",
+          "Extensive Feedback Analytics"
+        ]
+      },
+      {
+        "icon": "fa-solid fa-question-circle",
+        "title": "Ask the Instructor",
+        "description": "Enables the learners to post questions to the Course Instructor on a one-to-one mode.",
+        "features": [
+          "Query Management Module",
+          "Personalized Communication Between Instructor & Learner"
+        ]
+      },
+      {
+        "icon": "fa-solid fa-pencil-alt",
+        "title": "Assignment",
+        "description": "Organized learner evaluation method to assist the instructor in grading the enrolled learners.",
+        "features": [
+          "Assignment Management by Instructor",
+          "Assignment Completion by Learners",
+          "Elaborate Evaluation & Grading Features for Instructor"
+        ]
+      },
+      {
+        "icon": "fa-solid fa-pencil-alt",
+        "title": "Quiz Creation",
+        "description": "The built-in assessment module enables Course Instructors to create Quizzes for meaningful assessment of learners' learning levels. There are numerous features offered.",
+        "features": [
+          "User-friendly Question Editor",
+          "Structured Quiz Organizer",
+          "Learner and Context-Specific Quiz Assigner"
+        ]
+      },
+      {
+        "icon": "fa-solid fa-check-circle",
+        "title": "Quiz Delivery",
+        "description": "An elaborate quiz delivery module streamlines the assessment process to offer a context-aware, learner-friendly, secure, and transparent evaluation.",
+        "features": [
+          "Serves multiple evaluation processes",
+          "Usable as an online Exam Portal",
+          "Intuitive and engaging quiz presentation",
+          "Elaborate analytics to understand learner performance"
+        ]
+      },
+      {
+        "icon": "fa-solid fa-book",
+        "title": "eLibrary",
+        "description": "Provides a well-organized, catalogued, and searchable digital library of learning resources for instructors and learners alike.",
+        "features": [
+          "Supports multiple content forms",
+          "Filter-based search functionality",
+          "Structured management of learning resources"
+        ]
+      },
+      {
+        "icon": "fa-solid fa-cogs",
+        "title": "Administration & Analytics",
+        "description": "Features to support efficient administration of the platform with data-driven insights and analytics for improved decision-making.",
+        "features": [
+          "End-to-end platform administration",
+          "Intuitive dashboards for easy navigation",
+          "Elaborate report generation module"
+        ],
+        "extraClasses": "col-span-1 sm:col-span-1 md:col-span-2 lg:col-span-2 xl:col-span-3"
+      }
+    ]
+  },
+
+ "clients": {
+    "sectionTitle": "Trusted By Prestigious Institutions",
+    "sectionSubtext": "Our goal is to ensure our clients are guided and empowered to automate learning processes.",
+    "slides": [
+      [
+        {
+          "image": "clients/mpa.png",
+          "name": "e-Academy (Maharashtra Police Academy)",
+          "url": "https://eacademy.mpanashik.gov.in/",
+          "fullName": "Maharashtra Police Academy, Nashik, Maharashtra"
+        },
+        {
+          "image": "clients/chariot.png",
+          "name": "CHARIOT",
+          "url": "https://meghsikshak.in/chariot/",
+          "fullName": "Centre for Development of Advanced Computing, Hyderabad, MeitY, Government of India"
+        },
+        {
+          "image": "clients/cdac.png",
+          "name": "CAKES (C-DAC)",
+          "url": "https://cakes.cdac.in",
+          "fullName": "Centre for Development of Advanced Computing, MeitY, Government of India"
+        },
+        {
+          "image": "clients/dop.png",
+          "name": "Department of Post",
+          "url": "https://www.indiapost.gov.in/",
+          "fullName": "Department of Posts, Ministry of Communications, Government of India"
+        }
+      ],
+      [
+        {
+          "image": "clients/nsfu.png",
+          "name": "National Forensic Sciences University",
+          "url": "https://nfsu.mha.gov.in/",
+          "fullName": "National Forensic Sciences University, Ministry of Home Affairs, Government of India"
+        },
+        {
+          "image": "clients/brpd.png",
+          "name": "e-Ustad (BPRD)",
+          "url": "https://bprd.nic.in/",
+          "fullName": "Bureau of Police Research & Development, Ministry of Home Affairs, Government of India"
+        },
+        {
+          "image": "clients/kepa.png",
+          "name": "Kerala Police Academy (KEPA)",
+          "url": "https://lms.keralapoliceacademy.gov.in/DKMS/",
+          "fullName": "Kerala Police Academy, Thrissur, Kerala"
+        },
+        {
+          "image": "clients/cmet.png",
+          "name": "Centre for Materials for Electronics Technology",
+          "url": "https://kaushalvikascoeonewaste.com",
+          "fullName": "Centre for Materials for Electronics Technology, MeitY, Government of India"
+        }
+      ],
+      [
+         {
+          "image": "clients/ppa.png",
+          "name": "Punjab Police Academy (PPA)",
+          "url": "https://etrainingppa.punjabpolice.gov.in/",
+          "fullName": "Punjab Police Academy, Phillaur, Punjab"
+        },
+        
+        {
+          "image": "clients/bpsa.png",
+          "name": "Odisha Police Academy (BPSPA)",
+          "url": "https://bpspaeprakshikshyan.in/",
+          "fullName": "Biju Patnaik State Police Academy, Bhubaneswar, Odisha"
+        },
+        {
+          "image": "clients/muhs.png",
+          "name": "Maharashtra University of Health Sciences",
+          "url": "https://eprabodhini.lms.muhs.ac.in/",
+          "fullName": "Maharashtra University of Health Sciences, Nashik, DMED, Government of Maharashtra"
+        },
+         {
+          "image": "clients/tnpa.png",
+          "name": "Tamil Nadu Police Academy",
+          "url": "https://tnpekalvi.tn.gov.in/",
+          "fullName": "Tamil Nadu Police Academy, Chennai, Tamil Nadu"
+        }
+      ],
+      [
+       
+        {
+          "image": "clients/cme.png",
+          "name": "College of Military Engineering",
+          "url": "#",
+          "fullName": "College of Military Engineering, Pune, Indian Army"
+        }
+      ]
+    ]
+  },
+  "testimonials": {
+    "sectionTitle": "What Our Learners Are Saying",
+    "sectionSubtext": "All your feedback is heard to serve our users better",
+    "items": [
+      {
+        "image": "customerCarousel/customer-1.png",
+        "name": "Krishnakanth G",
+        "role": "Embedded Software Engineer, Visteon Corporation",
+        "quote": "I would like to express my thanks to the entire team for organizing such a wonderful course on Hardware. The course contents help me to understand the schematics easily and do my work without many issues."
+      },
+      {
+        "image": "customerCarousel/customer-2.png",
+        "name": "Archisman Shekhar",
+        "role": "Student, SJB Institute of Technology",
+        "quote": "I always appreciate the role of C-DAC in upskilling the student's talent. During the time of this pandemic, the C-DAC Mentor course was a great help for me to learn new things. Its student-friendly course benefits students to a great extent. Thanks for coming up with such ideas."
+      },
+      {
+        "image": "customerCarousel/customer-3.png",
+        "name": "Bharadwaj Tirumala",
+        "role": "Senior Technical Assistant, Indian Institute of Geomagnetism",
+        "quote": "What I liked most about the course was that the attention was given to the individual participant in the form of one-on-one online sessions for clarifying doubts. I thank C-DAC for offering this course and I look forward to joining such courses from C-DAC in the future."
+      }
+    ]
+  },
+
+  "getInTouch": {
+    "sectionTitle": "Serving Our Customers",
+    "sectionSubtext": "We want to give consumers a first-rate onboarding experience so they can get the most out of MeghSikshak. Customer service is something we work to include in every aspect of our business at MeghSikshak.",
+    "ctaLabel": "Get in Touch",
+    "modal": {
+      "address": "Plot No. 6 & 7, Hardware Park, Sy No. 1/1, Srisailam Highway Pahadi Shareef, Via, Keshavagiri Post, Hyderabad, Telangana 501510",
+      "addressMapUrl": "https://goo.gl/maps/GkNyAa6Q6GebAtu1A",
+      "emails": [
+        { "encoded": "meghsikshak@cdac.in", "href": "mailto:meghsikshak@cdac.in" },
+        { "encoded": "chariot@cdac.in", "href": "mailto:chariot@cdac.in" }
+      ],
+      "phone": {
+        "display": "+91 91825 61076",
+        "href": "tel:+919182561076"
+      }
+    }
+  },
+
+  "footer": {
+    "orgName": "Center for Development of Advanced Computing (C-DAC)",
+    "orgSubtext": "Ministry of Electronics and Information Technology (MeitY), Government of India",
+    "socialLinks": [
+      { "icon": "fa-brands fa-facebook", "href": "https://www.facebook.com/CDACINDIA", "label": "Facebook" },
+      { "icon": "fa-brands fa-x-twitter", "href": "https://twitter.com/cdacindia", "label": "X (Twitter)" },
+      { "icon": "fa-brands fa-linkedin", "href": "https://www.linkedin.com/company/cdacindia/", "label": "LinkedIn" },
+      { "icon": "fa-brands fa-youtube", "href": "https://www.youtube.com/c/CDACOfficial", "label": "YouTube" }
+    ]
+  }
+}

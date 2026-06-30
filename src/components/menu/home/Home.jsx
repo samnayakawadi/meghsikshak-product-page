@@ -1,5 +1,4 @@
 import AdvancedFeatures from "./components/AdvancedFeatures"
-import CustomerCarousel from "./components/CustomerCarousel"
 import Features from "./components/Features"
 import GetInTouch from "./components/GetInTouch"
 import Hero from "./components/Hero"
@@ -7,34 +6,33 @@ import Organizations from "./components/Organizations"
 import Stats from "./components/Stats"
 import TrustedBy from "./components/TrustedBy"
 // import TrustedBy2 from "./components/TrustedBy2"
+// import CustomerCarousel from "./components/CustomerCarousel"
 
-const Home = () => {
+const Home = ({ darkMode }) => {
     return (
-        <div>
-            <Hero />
-            <div id="statistics" className=" bg-base-200">
-                <Stats />
+        <div className="w-full">
+            <Hero darkMode={darkMode} />
+            {/* <div id="statistics">
+                <Stats darkMode={darkMode} />
+            </div> */}
+            <div id="organizations">
+                <Organizations darkMode={darkMode} />
             </div>
-            <div className="px-3">
-                <div className="pt-5" id="organizations">
-                    <Organizations />
-                </div>
-                <div className="pt-5" id="highlights">
-                    <Features />
-                </div>
-                <div className="pt-5" id="features">
-                    <AdvancedFeatures />
-                </div>
+            <div id="highlights">
+                <Features darkMode={darkMode} />
             </div>
-            <div className="pt-5" id="clients">
-                <TrustedBy />
+            <div id="features">
+                <AdvancedFeatures darkMode={darkMode} />
+            </div>
+            <div id="clients">
+                <TrustedBy darkMode={darkMode} />
             </div>
             {/* Do Not Remove This */}
-            {/* <div className="">
+            {/* <div>
                 <CustomerCarousel />
             </div> */}
-            <div className="" id="contact">
-                <GetInTouch />
+            <div id="contact">
+                <GetInTouch darkMode={darkMode} />
             </div>
         </div>
     )
