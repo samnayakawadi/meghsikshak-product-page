@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import CountUp from "react-countup";
-import meghsikshak from "./images/hero/meghsikshak.png";
+import meghsikshak from "./images/hero/meghsikshak210720261209.png";
 import siteData from "../../../../data.json";
 
 /* ─────────────────────────────────────────────
@@ -88,8 +88,8 @@ const AuroraBackground = ({ darkMode }) => {
 const AnimatedBadge = ({ darkMode }) => (
     <div className="inline-flex items-center gap-2 mb-6">
         <div className={`flex items-center gap-2 px-4 py-1.5 rounded-full border text-xs font-semibold tracking-wider uppercase backdrop-blur-sm ${darkMode
-                ? "bg-indigo-900/50 border-indigo-500/40 text-indigo-300"
-                : "bg-white/15 border-white/30 text-white"
+            ? "bg-indigo-900/50 border-indigo-500/40 text-indigo-300"
+            : "bg-white/15 border-white/30 text-white"
             }`} style={{ animation: "badgePulse 3s ease-in-out infinite" }}>
             <span className="w-2 h-2 rounded-full bg-emerald-400"
                 style={{ animation: "dotBlink 1.5s ease-in-out infinite" }} />
@@ -104,7 +104,7 @@ const AnimatedBadge = ({ darkMode }) => (
 const ProductImageCard = ({ darkMode }) => {
     const pills = [
         { icon: "fa-solid fa-bolt", label: "Fast", top: "25%", left: "100%", delay: "0s" },
-        { icon: "fa-solid fa-globe", label: "Multilingual", top: "65%", left: "-22%", delay: "0.6s" },
+        { icon: "fa-solid fa-globe", label: "Multilingual", top: "5%", left: "90%", delay: "0.6s" },
         { icon: "fa-solid fa-cloud", label: "Cloud Ready", top: "88%", left: "82%", delay: "1.2s" },
     ];
 
@@ -130,7 +130,7 @@ const ProductImageCard = ({ darkMode }) => {
             }} />
 
             {/* Feature pills */}
-            {pills.map((p, i) => (
+            {/* {pills.map((p, i) => (
                 <div key={i} className="absolute flex items-center gap-1.5 px-3 py-1.5 rounded-full text-white text-xs font-semibold shadow-xl backdrop-blur-md border whitespace-nowrap z-20"
                     style={{
                         top: p.top, left: p.left,
@@ -140,7 +140,7 @@ const ProductImageCard = ({ darkMode }) => {
                     }}>
                     <i className={`${p.icon} text-xs text-indigo-300`} /> {p.label}
                 </div>
-            ))}
+            ))} */}
 
             {/* Image */}
             <div className="relative z-10">

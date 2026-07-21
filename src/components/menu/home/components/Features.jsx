@@ -238,12 +238,12 @@ const Features = ({ darkMode }) => {
                                     </p>
 
                                     {/* Bottom "Learn More" tag — slides up on hover */}
-                                    <div className={`flex items-center gap-1.5 text-xs font-semibold transition-all duration-300 ${isHov ? "opacity-100 translate-y-0" : "opacity-0 translate-y-2"
+                                    {/* <div className={`flex items-center gap-1.5 text-xs font-semibold transition-all duration-300 ${isHov ? "opacity-100 translate-y-0" : "opacity-0 translate-y-2"
                                         }`}
                                         style={{ color: acc.from }}>
                                         <i className="fa-solid fa-circle-arrow-right text-sm" />
                                         Explore feature
-                                    </div>
+                                    </div> */}
 
                                     {/* Bottom accent bar */}
                                     <div className="absolute bottom-0 left-0 right-0 h-0.5 transition-all duration-500 rounded-b-2xl"

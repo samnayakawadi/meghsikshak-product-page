@@ -213,8 +213,8 @@ const TrustedBy = ({ darkMode }) => {
                                                                 alt={client.name}
                                                                 className="object-contain relative z-10 w-full h-full transition-transform duration-300"
                                                                 style={{
-                                                                    maxWidth: "clamp(48px,10vw,80px)",
-                                                                    maxHeight: "clamp(48px,10vw,80px)",
+                                                                    maxWidth: "clamp(70px,14vw,110px)",
+                                                                    maxHeight: "clamp(70px,14vw,110px)",
                                                                     transform: isHov ? "scale(1.1)" : "scale(1)",
                                                                 }}
                                                             />
@@ -228,7 +228,7 @@ const TrustedBy = ({ darkMode }) => {
                                                 </div>
 
                                                 {/* Name */}
-                                                <a href={client.url} target="_blank" rel="noreferrer"
+                                                {/* <a href={client.url} target="_blank" rel="noreferrer"
                                                     className="text-center leading-snug px-1 font-medium transition-colors duration-200"
                                                     style={{
                                                         fontSize: "clamp(9px,1.4vw,11px)",
@@ -239,7 +239,21 @@ const TrustedBy = ({ darkMode }) => {
                                                         overflow: "hidden",
                                                     }}>
                                                     {client.fullName}
-                                                </a>
+                                                </a> */}
+
+                                                <div
+                                                    className="text-center leading-snug px-1 font-medium transition-colors duration-200"
+                                                    style={{
+                                                        fontSize: "clamp(9px,1.4vw,11px)",
+                                                        color: isHov ? "rgba(255,255,255,1)" : "rgba(255,255,255,0.6)",
+                                                        display: "-webkit-box",
+                                                        WebkitLineClamp: 3,
+                                                        WebkitBoxOrient: "vertical",
+                                                        overflow: "hidden",
+                                                    }}
+                                                >
+                                                    {client.fullName}
+                                                </div>
                                             </div>
                                         );
                                     })}

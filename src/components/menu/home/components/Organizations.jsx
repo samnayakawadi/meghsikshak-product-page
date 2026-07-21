@@ -206,7 +206,7 @@ const Organizations = ({ darkMode }) => {
                                         </ul>
 
                                         {/* Bottom tag */}
-                                        <div className={`mt-6 flex justify-center transition-all duration-300 ${isHov ? "opacity-100 translate-y-0" : "opacity-0 translate-y-2"
+                                        {/* <div className={`mt-6 flex justify-center transition-all duration-300 ${isHov ? "opacity-100 translate-y-0" : "opacity-0 translate-y-2"
                                             }`}>
                                             <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full"
                                                 style={{
@@ -217,7 +217,7 @@ const Organizations = ({ darkMode }) => {
                                                 <i className="fa-solid fa-arrow-right text-[10px]" />
                                                 Learn More
                                             </span>
-                                        </div>
+                                        </div> */}
                                     </div>
                                 </div>
                             </div>

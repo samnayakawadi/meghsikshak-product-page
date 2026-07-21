@@ -4,7 +4,7 @@ import Home from "./components/menu/home/Home";
 import Navbar from "./components/navbar/Navbar";
 
 function App() {
-  const [darkMode, setDarkMode] = useState(true);
+  const [darkMode, setDarkMode] = useState(false);
 
   // Apply dark class to <html> for any Tailwind dark: utilities
   useEffect(() => {

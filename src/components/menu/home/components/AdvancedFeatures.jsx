@@ -182,7 +182,7 @@ const FeatureCard = ({ icon, title, description, features, accentIdx, extraClass
                         </div>
 
                         {/* Hover tag */}
-                        <div
+                        {/* <div
                             className="flex items-center gap-1.5 text-xs font-semibold transition-all duration-300 mt-auto pt-2"
                             style={{
                                 color: acc.from,
@@ -192,7 +192,7 @@ const FeatureCard = ({ icon, title, description, features, accentIdx, extraClass
                         >
                             <i className="fa-solid fa-circle-arrow-right" />
                             Explore feature
-                        </div>
+                        </div> */}
                     </div>
 
                     {/* Bottom accent bar */}
