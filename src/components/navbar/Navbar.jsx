@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import logo from "./images/megh-logo-v2.png";
 import siteData from "../../data.json";
 import cdac from "../footer/images/cdac.png";
+import cdacWhite from "../footer/images/cdac_white.png";
 
 const Navbar = ({ darkMode, setDarkMode }) => {
     const { menuItems, whatsappLink } = siteData.navbar;
@@ -117,7 +118,7 @@ const Navbar = ({ darkMode, setDarkMode }) => {
                         {/* Partner Logo */}
                         <div className={`border-l pl-6 ${darkMode ? "border-gray-700" : "border-gray-300"}`}>
                             <img
-                                src={cdac}
+                                src={darkMode ? cdacWhite : cdac}
                                 alt="CDAC"
                                 className="h-10 w-auto object-contain transition-transform duration-300 hover:scale-105"
                             />
@@ -128,7 +129,7 @@ const Navbar = ({ darkMode, setDarkMode }) => {
                     <div className="flex lg:hidden items-center gap-4 z-[110]">
                         <div className={`border-l pl-6 ${darkMode ? "border-gray-700" : "border-gray-300"}`}>
                             <img
-                                src={cdac}
+                                src={darkMode ? cdacWhite : cdac}
                                 alt="CDAC"
                                 className="h-10 w-auto object-contain transition-transform duration-300 hover:scale-105"
                             />
