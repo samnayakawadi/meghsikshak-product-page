@@ -67,9 +67,6 @@ const Organizations = ({ darkMode }) => {
 
             {/* ── Section header ── */}
             <div className="relative z-10 text-center mb-16">
-                {/* Pill label */}
-
-
                 <h2 className="text-3xl md:text-5xl font-extrabold leading-tight px-4 mb-4">
                     <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500">
                         {sectionTitle}{" "}
@@ -184,11 +181,11 @@ const Organizations = ({ darkMode }) => {
                                         <div className={`w-full h-px mb-5 ${darkMode ? "bg-gray-700" : "bg-gray-100"
                                             }`} />
 
-                                        {/* Features */}
-                                        <ul className="space-y-3">
+                                        {/* Features - Centered Block with Left-Aligned text */}
+                                        <ul className="space-y-3 w-fit mx-auto">
                                             {card.features.map((feat, j) => (
                                                 <li key={j}
-                                                    className={`flex items-start gap-3 text-sm ${darkMode ? "text-gray-300" : "text-gray-600"
+                                                    className={`flex items-start gap-3 text-sm text-left ${darkMode ? "text-gray-300" : "text-gray-600"
                                                         }`}
                                                     style={isHov ? {
                                                         animation: `featureFadeIn 0.3s ease-out ${j * 0.06}s both`
@@ -200,7 +197,7 @@ const Organizations = ({ darkMode }) => {
                                                         }}>
                                                         <i className="fa-solid fa-check text-white" style={{ fontSize: "8px" }} />
                                                     </span>
-                                                    {feat}
+                                                    <span>{feat}</span>
                                                 </li>
                                             ))}
                                         </ul>
@@ -208,15 +205,7 @@ const Organizations = ({ darkMode }) => {
                                         {/* Bottom tag */}
                                         {/* <div className={`mt-6 flex justify-center transition-all duration-300 ${isHov ? "opacity-100 translate-y-0" : "opacity-0 translate-y-2"
                                             }`}>
-                                            <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full"
-                                                style={{
-                                                    background: `linear-gradient(135deg, ${icon.from}22, ${icon.to}22)`,
-                                                    color: icon.from,
-                                                    border: `1px solid ${icon.from}44`,
-                                                }}>
-                                                <i className="fa-solid fa-arrow-right text-[10px]" />
-                                                Learn More
-                                            </span>
+                                            ...
                                         </div> */}
                                     </div>
                                 </div>

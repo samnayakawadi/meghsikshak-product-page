@@ -9,19 +9,32 @@ const GetInTouchModal = ({ isOpen, onClose, darkMode }) => {
     const { modal } = siteData.getInTouch;
     if (!isOpen) return null;
 
+    // Intelligently split the address string after "(C-DAC),"
+    const splitIndex = modal.address.indexOf("(C-DAC),") !== -1
+        ? modal.address.indexOf("(C-DAC),") + "(C-DAC),".length
+        : modal.address.length;
+
+    const addressLine1 = modal.address.substring(0, splitIndex).trim();
+    const addressLine2 = modal.address.substring(splitIndex).trim();
+
     const rows = [
         {
             icon: "fa-solid fa-location-dot",
             color: "#f472b6",
             label: "Address",
             content: (
-                <p className="text-sm leading-relaxed" style={{ color: darkMode ? "rgba(203,213,225,0.85)" : "rgba(255,255,255,0.88)" }}>
-                    {modal.address}
+                <div className="text-sm leading-relaxed pr-4" style={{ color: darkMode ? "rgba(203,213,225,0.85)" : "rgba(255,255,255,0.88)" }}>
+                    {/* Organization Name on its own line */}
+                    <span className="block font-semibold mb-1" style={{ color: "rgba(255,255,255,0.95)" }}>
+                        {addressLine1}
+                    </span>
+                    {/* The rest of the address on the next line */}
+                    <span>{addressLine2}</span>
                     <a href={modal.addressMapUrl} target="_blank" rel="noreferrer"
-                        className="ml-2 hover:opacity-70 transition-opacity">
+                        className="ml-2 hover:opacity-70 transition-opacity text-pink-300">
                         <i className="fa-solid fa-arrow-up-right-from-square text-xs" />
                     </a>
-                </p>
+                </div>
             ),
         },
         {
@@ -29,7 +42,7 @@ const GetInTouchModal = ({ isOpen, onClose, darkMode }) => {
             color: "#34d399",
             label: "Email",
             content: (
-                <div className="flex flex-col gap-1">
+                <div className="flex flex-col gap-1.5">
                     {modal.emails.map((email, i) => (
                         <a key={i} href={email.href}
                             className="text-sm font-medium flex items-center gap-1.5 hover:opacity-70 transition-opacity"
@@ -71,7 +84,7 @@ const GetInTouchModal = ({ isOpen, onClose, darkMode }) => {
                 }
             `}</style>
 
-            <div className="relative w-full max-w-md rounded-3xl overflow-hidden shadow-2xl"
+            <div className="relative w-full max-w-xl rounded-3xl overflow-hidden shadow-2xl"
                 style={{ animation: "modalIn 0.35s ease-out both" }}
                 onClick={e => e.stopPropagation()}>
 
@@ -124,16 +137,16 @@ const GetInTouchModal = ({ isOpen, onClose, darkMode }) => {
                     </div>
 
                     {/* Info rows */}
-                    <div className="flex flex-col gap-5 mb-7">
+                    <div className="flex flex-col gap-6 mb-7">
                         {rows.map((row, i) => (
                             <div key={i} className="flex gap-4 items-start">
                                 {/* Icon badge */}
-                                <div className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5"
+                                <div className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5"
                                     style={{ background: `${row.color}22`, border: `1px solid ${row.color}44` }}>
                                     <i className={`${row.icon} text-sm`} style={{ color: row.color }} />
                                 </div>
-                                <div>
-                                    <p className="text-[10px] font-bold uppercase tracking-widest mb-1"
+                                <div className="flex-1">
+                                    <p className="text-[10px] font-bold uppercase tracking-widest mb-1.5"
                                         style={{ color: "rgba(255,255,255,0.4)" }}>
                                         {row.label}
                                     </p>
@@ -165,31 +178,33 @@ const GetInTouchModal = ({ isOpen, onClose, darkMode }) => {
    Main GetInTouch Section
 ───────────────────────────────────────────── */
 const GetInTouch = ({ darkMode }) => {
-    const { sectionTitle, sectionSubtext, ctaLabel } = siteData.getInTouch;
+    // Destructuring data dynamically from JSON
+    const { sectionTitle, sectionSubtext, ctaLabel, modal } = siteData.getInTouch;
     const [modalOpen, setModalOpen] = useState(false);
     const [hovered, setHovered] = useState(false);
 
+    // Quick access cards generated dynamically from the JSON
     const contactDetails = [
         {
             icon: "fa-solid fa-envelope",
             color: "#34d399",
             label: "Email Us",
-            value: "meghsikshak@cdac.in",
-            href: "mailto:meghsikshak@cdac.in",
+            value: modal.emails[0].encoded, // Gets 'meghsikshak@cdac.in' from JSON
+            href: modal.emails[0].href,
         },
         {
             icon: "fa-solid fa-phone",
             color: "#67e8f9",
             label: "Call Us",
-            value: "+91 9182561076",
-            href: "tel:+919182561076",
+            value: modal.phone.display, // Gets '+91 91825 61076' from JSON
+            href: modal.phone.href,
         },
         {
             icon: "fa-solid fa-location-dot",
             color: "#f472b6",
             label: "Visit Us",
             value: "Hyderabad, Telangana",
-            href: "https://goo.gl/maps/GkNyAa6Q6GebAtu1A",
+            href: modal.addressMapUrl, // Gets the Google Maps link from JSON
         },
     ];
 
@@ -295,7 +310,7 @@ const GetInTouch = ({ darkMode }) => {
                             onClick={() => setModalOpen(true)}
                             onMouseEnter={() => setHovered(true)}
                             onMouseLeave={() => setHovered(false)}
-                            className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full font-semibold text-sm text-white transition-all duration-300 mb-10"
+                            className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full font-semibold text-sm text-white transition-all duration-300 mb-8"
                             style={{
                                 background: hovered
                                     ? "rgba(255,255,255,0.25)"
@@ -313,6 +328,13 @@ const GetInTouch = ({ darkMode }) => {
                             <i className="fa-solid fa-arrow-right text-xs transition-transform duration-300"
                                 style={{ transform: hovered ? "translateX(3px)" : "translateX(0)" }} />
                         </button>
+
+                        {/* Organization Name Addition */}
+                        <div className="mb-4">
+                            <h3 className="text-base sm:text-lg font-bold tracking-wide" style={{ color: "rgba(255,255,255,0.95)" }}>
+                                Centre for Development of Advanced Computing
+                            </h3>
+                        </div>
 
                         {/* Contact detail cards */}
                         <div className="flex flex-col sm:flex-row md:flex-col lg:flex-row gap-3 justify-center md:justify-start">
@@ -411,16 +433,18 @@ const GetInTouch = ({ darkMode }) => {
                         Your information is secure and will not be shared with third parties
                     </p>
                     <div className="flex items-center gap-4">
-                        <a href="mailto:meghsikshak@cdac.in"
+                        {/* Dynamic Email from JSON */}
+                        <a href={modal.emails[0].href}
                             className="text-xs font-medium transition-opacity hover:opacity-70"
                             style={{ color: "rgba(255,255,255,0.55)" }}>
-                            meghsikshak@cdac.in
+                            {modal.emails[0].encoded}
                         </a>
                         <span style={{ color: "rgba(255,255,255,0.2)" }}>·</span>
-                        <a href="tel:+919182561076"
+                        {/* Dynamic Phone from JSON */}
+                        <a href={modal.phone.href}
                             className="text-xs font-medium transition-opacity hover:opacity-70"
                             style={{ color: "rgba(255,255,255,0.55)" }}>
-                            +91 9182561076
+                            {modal.phone.display}
                         </a>
                     </div>
                 </div>

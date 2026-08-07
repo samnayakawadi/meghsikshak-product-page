@@ -1,4 +1,4 @@
-import cdac from "./images/cdac.png";
+import cdac from "./images/cdac_white.png";
 import siteData from "../../data.json";
 
 const Footer = ({ darkMode }) => {
@@ -64,7 +64,7 @@ const Footer = ({ darkMode }) => {
                         style={{ background: "rgba(99,102,241,0.12)" }} />
                     <img
                         src={cdac}
-                        width="100"
+                        width="150"
                         alt="CDAC Logo"
                         className="relative z-10 transition-transform duration-300 hover:scale-105"
                         style={{ filter: "brightness(1.05)" }}

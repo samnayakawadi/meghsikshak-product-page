@@ -3,15 +3,32 @@
     "logoAlt": "MeghSikshak Logo",
     "whatsappLink": "https://wa.link/kjwgg3",
     "menuItems": [
-      { "name": "Home", "href": "#home" },
-      { "name": "Target Sectors", "href": "#organizations" },
-      { "name": "Platform Features", "href": "#highlights" },
-      { "name": "Why Choose Us?", "href": "#features" },
-      { "name": "Clients", "href": "#clients" },
-      { "name": "Get in Touch", "href": "#contact" }
+      {
+        "name": "Home",
+        "href": "#home"
+      },
+      {
+        "name": "Target Sectors",
+        "href": "#organizations"
+      },
+      {
+        "name": "Platform Features",
+        "href": "#highlights"
+      },
+      {
+        "name": "Why Choose Us?",
+        "href": "#features"
+      },
+      {
+        "name": "Clients",
+        "href": "#clients"
+      },
+      {
+        "name": "Get in Touch",
+        "href": "#contact"
+      }
     ]
   },
-
   "hero": {
     "heading": "The Best Enterprise Software for Online Learning",
     "subtext": [
@@ -35,7 +52,6 @@
       }
     ]
   },
-
   "stats": [
     {
       "icon": "fa-solid fa-handshake",
@@ -72,10 +88,12 @@
       "duration": 3
     }
   ],
-
   "organizations": {
     "sectionTitle": "Designed for",
-    "sectionHighlights": ["Government Institutions, Defence Organizations, Corporates", "Educational Institutions"],
+    "sectionHighlights": [
+      "Government Institutions, Defence Organizations, Corporates",
+      "Educational Institutions"
+    ],
     "sectionSubtext": "Our solutions are developed using superior enterprise technologies to suit a wide range of target users.",
     "cards": [
       {
@@ -114,7 +132,6 @@
       }
     ]
   },
-
   "productOverview": {
     "sectionTitle": "Product Overview",
     "sectionSubtext": "Offers a balanced service offering of user engagement, convenience, scalability, and security",
@@ -151,7 +168,6 @@
       }
     ]
   },
-
   "advancedFeatures": {
     "sectionTitle": "Why choose",
     "sectionBrand": "MeghSikshak?",
@@ -182,7 +198,7 @@
         "title": "Multiple Roles",
         "description": "Our learning platform has primarily three user roles: Learner, Instructor, and Admin.",
         "features": [
-          "Instructor — Develops, oversees, and submits the content to the admin for approval",
+          "Instructor — Develops and submits the content to the admin for approval",
           "Learner — Consumes the content in a self-paced manner",
           "Admin — Oversees the overall administration of the platform"
         ]
@@ -292,8 +308,7 @@
       }
     ]
   },
-
- "clients": {
+  "clients": {
     "sectionTitle": "Trusted By Prestigious Institutions",
     "sectionSubtext": "Our goal is to ensure our clients are guided and empowered to automate learning processes.",
     "slides": [
@@ -350,13 +365,12 @@
         }
       ],
       [
-         {
+        {
           "image": "clients/ppa.png",
           "name": "Punjab Police Academy (PPA)",
           "url": "https://etrainingppa.punjabpolice.gov.in/",
           "fullName": "Punjab Police Academy, Phillaur, Punjab"
         },
-        
         {
           "image": "clients/bpsa.png",
           "name": "Odisha Police Academy (BPSPA)",
@@ -369,7 +383,7 @@
           "url": "https://eprabodhini.lms.muhs.ac.in/",
           "fullName": "Maharashtra University of Health Sciences, Nashik, DMED, Government of Maharashtra"
         },
-         {
+        {
           "image": "clients/tnpa.png",
           "name": "Tamil Nadu Police Academy",
           "url": "https://tnpekalvi.tn.gov.in/",
@@ -377,7 +391,6 @@
         }
       ],
       [
-       
         {
           "image": "clients/cme.png",
           "name": "College of Military Engineering",
@@ -411,17 +424,22 @@
       }
     ]
   },
-
   "getInTouch": {
     "sectionTitle": "Serving Our Customers",
     "sectionSubtext": "We want to give consumers a first-rate onboarding experience so they can get the most out of MeghSikshak. Customer service is something we work to include in every aspect of our business at MeghSikshak.",
     "ctaLabel": "Get in Touch",
     "modal": {
-      "address": "Plot No. 6 & 7, Hardware Park, Sy No. 1/1, Srisailam Highway Pahadi Shareef, Via, Keshavagiri Post, Hyderabad, Telangana 501510",
+      "address": "Centre for Development of Advanced Computing (C-DAC),       No. 6 & 7, Hardware Park, Sy No. 1/1, Srisailam Highway Pahadi Shareef, Via, Keshavagiri Post, Hyderabad, Telangana 501510",
       "addressMapUrl": "https://goo.gl/maps/GkNyAa6Q6GebAtu1A",
       "emails": [
-        { "encoded": "meghsikshak@cdac.in", "href": "mailto:meghsikshak@cdac.in" },
-        { "encoded": "chariot@cdac.in", "href": "mailto:chariot@cdac.in" }
+        {
+          "encoded": "meghsikshak@cdac.in",
+          "href": "mailto:meghsikshak@cdac.in"
+        },
+        {
+          "encoded": "chariot@cdac.in",
+          "href": "mailto:chariot@cdac.in"
+        }
       ],
       "phone": {
         "display": "+91 91825 61076",
@@ -429,15 +447,30 @@
       }
     }
   },
-
   "footer": {
     "orgName": "Center for Development of Advanced Computing (C-DAC)",
     "orgSubtext": "Ministry of Electronics and Information Technology (MeitY), Government of India",
     "socialLinks": [
-      { "icon": "fa-brands fa-facebook", "href": "https://www.facebook.com/CDACINDIA", "label": "Facebook" },
-      { "icon": "fa-brands fa-x-twitter", "href": "https://twitter.com/cdacindia", "label": "X (Twitter)" },
-      { "icon": "fa-brands fa-linkedin", "href": "https://www.linkedin.com/company/cdacindia/", "label": "LinkedIn" },
-      { "icon": "fa-brands fa-youtube", "href": "https://www.youtube.com/c/CDACOfficial", "label": "YouTube" }
+      {
+        "icon": "fa-brands fa-facebook",
+        "href": "https://www.facebook.com/CDACINDIA",
+        "label": "Facebook"
+      },
+      {
+        "icon": "fa-brands fa-x-twitter",
+        "href": "https://twitter.com/cdacindia",
+        "label": "X (Twitter)"
+      },
+      {
+        "icon": "fa-brands fa-linkedin",
+        "href": "https://www.linkedin.com/company/cdacindia/",
+        "label": "LinkedIn"
+      },
+      {
+        "icon": "fa-brands fa-youtube",
+        "href": "https://www.youtube.com/c/CDACOfficial",
+        "label": "YouTube"
+      }
     ]
   }
 }
